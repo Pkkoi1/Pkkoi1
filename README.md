@@ -16,24 +16,26 @@
 
 ---
 
+
 ## 👨‍💻 About Me | Giới thiệu
 
-<img align="right" width="380" src="https://github.com/user-attachments/assets/7884a2ec-5cb2-4ed0-ae38-91071b8c2357" alt="Developer Animation" />
+<div align="center">
+  <img src="https://github.com/user-attachments/assets/7884a2ec-5cb2-4ed0-ae38-91071b8c2357" width="100%" alt="Developer Animation"/>
+</div>
+
+<br/>
+
+### 👋 A little about myself
 
 - 🎓 Software Engineering graduate.
-- 💻 Interested in Full-stack Web Development.
+- 💻 Full-stack Web Development enthusiast.
 - ⚛️ Experienced in ReactJS and TypeScript.
 - ⚙️ Familiar with Node.js and RESTful APIs.
 - 🗄️ Working with MongoDB and SQL databases.
-- 🤖 Interested in AI integration.
-- 🚀 Passionate about modern technologies.
-- ⚡ Always learning and improving.
+- 🤖 Interested in AI integration and modern technologies.
+- 🚀 Passionate about building practical web applications.
 
-**🇻🇳 Tiếng Việt**
 
-Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Developer. Yêu thích xây dựng ứng dụng web hiện đại, tích hợp API và khám phá các công nghệ mới.
-
-<br clear="all"/>
 
 ---
 
