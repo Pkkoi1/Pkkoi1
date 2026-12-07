@@ -36,7 +36,7 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Dev
 
 <td width="35%" align="center" valign="center">
 
-<img src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/about_me.gif"
+<img src="[https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/about_me.gif](https://github.com/user-attachments/assets/7884a2ec-5cb2-4ed0-ae38-91071b8c2357)"
      width="280"
      alt="Animated Developer"/>
 
