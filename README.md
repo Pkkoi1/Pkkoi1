@@ -5,7 +5,7 @@
 
 ### Full-stack Developer | ReactJS | TypeScript | Node.js
 
-*Building modern web applications and exploring innovative technologies.*
+<p>Building modern web applications and exploring innovative technologies.</p>
 
 [![GitHub](https://img.shields.io/badge/GitHub-Pkkoi1-181717?style=for-the-badge&logo=github)](https://github.com/Pkkoi1)
 ![Profile Views](https://komarev.com/ghpvc/?username=Pkkoi1&style=for-the-badge&color=0e75b6)
@@ -16,19 +16,30 @@
 
 ## 👨‍💻 About Me | Giới thiệu
 
-**English**
+<table>
+<tr>
+<td width="65%" valign="center">
 
-I'm a Software Engineering graduate with an interest in Full-stack Web Development. I enjoy building user-friendly interfaces, developing application features, and integrating APIs to create practical software solutions.
+I'm a Software Engineering graduate interested in Full-stack Web Development. I enjoy building user-friendly interfaces, developing application features, and integrating APIs to create practical software solutions.
 
 - 🎓 Software Engineering graduate.
-- 💻 Experienced in Front-End development with ReactJS and TypeScript.
-- ⚙️ Familiar with Node.js, RESTful APIs, and database integration.
-- 🤖 Interested in AI integration and AI-powered applications.
-- 🌱 Continuously learning and improving my Full-stack development skills.
+- 💻 Front-End: ReactJS, TypeScript.
+- ⚙️ Back-End: Node.js, RESTful APIs.
+- 🗄️ Database: MongoDB, SQL Server, MariaDB.
+- 🤖 Interested in AI integration and modern technologies.
 
 **Tiếng Việt**
 
-Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng phát triển theo Full-stack Developer. Có nền tảng về phát triển giao diện, xây dựng chức năng ứng dụng và tích hợp API. Luôn chủ động học hỏi, thực hành và nâng cao kỹ năng thông qua các dự án thực tế.
+Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Developer. Có nền tảng phát triển giao diện, xây dựng chức năng ứng dụng và tích hợp API. Luôn chủ động học hỏi và nâng cao kỹ năng thông qua thực hành.
+
+</td>
+<td width="35%" align="center" valign="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/212750337-1a2e8f6b-c1cb-4e58-9a2d-99f1ef6d4d52.gif" width="100%" alt="Coding animation"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
@@ -48,7 +59,6 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng phát triển 
 ### ⚙️ Backend
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![Express.js](https://img.shields.io/badge/Express.js-000000?style=for-the-badge&logo=express&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
 ### 🗄️ Database & Search Engine
@@ -58,7 +68,7 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng phát triển 
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-### 🔧 Tools & Technologies
+### 🔧 Tools & Others
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -66,27 +76,15 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng phát triển 
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
 ![Figma](https://img.shields.io/badge/Figma-F24E1E?style=for-the-badge&logo=figma&logoColor=white)
 ![Cloudinary](https://img.shields.io/badge/Cloudinary-3448C5?style=for-the-badge&logo=cloudinary&logoColor=white)
-
-### 🤖 AI & Integration
-
-![Gemini](https://img.shields.io/badge/Google_Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
-
-- Gemini API integration
-- AI-powered features and chatbot integration
-- AI-assisted software development
+![Gemini](https://img.shields.io/badge/Gemini-8E75B2?style=for-the-badge&logo=googlegemini&logoColor=white)
 
 ---
 
-## 💡 What I Do | Lĩnh vực quan tâm
+## 🌱 Currently Learning | Đang phát triển
 
-- 🎨 **Frontend Development:** Building responsive and user-friendly interfaces with ReactJS and TypeScript.
-- ⚙️ **Backend Development:** Developing application features and integrating RESTful APIs with Node.js.
-- 🗄️ **Database Management:** Working with MongoDB and relational databases.
-- 🤖 **AI Integration:** Exploring AI-powered applications and integrating AI services.
-
----
-
-## 🌱 Currently Learning | Đang học hỏi
+<table>
+<tr>
+<td width="65%" valign="center">
 
 - Advanced ReactJS and TypeScript.
 - Node.js and Back-End development.
@@ -94,13 +92,20 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng phát triển 
 - Full-stack application architecture.
 - AI integration in modern applications.
 
----
-
-## 🎯 Career Goals | Mục tiêu nghề nghiệp
+**Career Goal**
 
 Continuously improving my technical skills, building practical applications, and growing as a Full-stack Developer.
 
-Không ngừng hoàn thiện kỹ năng chuyên môn, tích lũy kinh nghiệm thực tế và hướng đến trở thành Full-stack Developer có khả năng xây dựng các ứng dụng hoàn chỉnh.
+Không ngừng hoàn thiện kỹ năng chuyên môn, tích lũy kinh nghiệm thực tế và hướng đến khả năng xây dựng các ứng dụng hoàn chỉnh.
+
+</td>
+<td width="35%" align="center" valign="center">
+
+<img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="100%" alt="Developer animation"/>
+
+</td>
+</tr>
+</table>
 
 ---
 
