@@ -62,12 +62,6 @@
 - Full-stack Web Development
 - AI Integration
 
-### 📊 GitHub Statistics
-
-<p align="center">
-  <img src="https://github-readme-stats.vercel.app/api?username=Pkkoi1&show_icons=true&theme=github_dark&hide_border=true" height="165" />
-  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pkkoi1&layout=compact&theme=github_dark&hide_border=true" height="165" />
-</p>
 
 ### 📫 Connect With Me
 
