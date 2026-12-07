@@ -14,33 +14,35 @@
 
 ---
 
+
 ## 👨‍💻 About Me | Giới thiệu
 
 <table>
 <tr>
 <td width="65%" valign="center">
 
-I'm a Software Engineering graduate interested in Full-stack Web Development. I enjoy building user-friendly interfaces, developing application features, and integrating APIs to create practical software solutions.
-
-- 🎓 Software Engineering graduate.
-- 💻 Front-End: ReactJS, TypeScript.
-- ⚙️ Back-End: Node.js, RESTful APIs.
-- 🗄️ Database: MongoDB, SQL Server, MariaDB.
+- 🔭 I'm interested in Full-stack Web Development.
+- 🎓 Graduated with a degree in Software Engineering.
+- 💻 Experienced in ReactJS and TypeScript.
+- ⚙️ Familiar with Node.js, RESTful APIs and databases.
 - 🤖 Interested in AI integration and modern technologies.
+- ⚡ Passionate about technology and coding.
 
 **Tiếng Việt**
 
-Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Developer. Có nền tảng phát triển giao diện, xây dựng chức năng ứng dụng và tích hợp API. Luôn chủ động học hỏi và nâng cao kỹ năng thông qua thực hành.
+Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Developer. Yêu thích xây dựng ứng dụng web hiện đại, tích hợp API và khám phá các công nghệ mới.
 
 </td>
+
 <td width="35%" align="center" valign="center">
 
-<img src="https://user-images.githubusercontent.com/74038190/212750337-1a2e8f6b-c1cb-4e58-9a2d-99f1ef6d4d52.gif" width="100%" alt="Coding animation"/>
+<img src="https://raw.githubusercontent.com/7oSkaaa/7oSkaaa/main/Images/about_me.gif"
+     width="280"
+     alt="Animated Developer"/>
 
 </td>
 </tr>
 </table>
-
 ---
 
 ## 🛠️ Tech Stack | Công nghệ
