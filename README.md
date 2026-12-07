@@ -3,51 +3,43 @@
 
 # 👋 Hi, I'm Pham Dang Khoi
 
-### Full-stack Developer | ReactJS | TypeScript | Node.js
+<img src="https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=23&pause=1000&color=38BDF8&center=true&vCenter=true&width=600&lines=Full-stack+Developer;ReactJS+%7C+TypeScript+%7C+Node.js;Building+Modern+Web+Applications;Always+Learning+New+Technologies" alt="Typing SVG" />
 
-<p>Building modern web applications and exploring innovative technologies.</p>
+<p>
+  Building modern web applications and exploring innovative technologies.
+</p>
 
-[![GitHub](https://img.shields.io/badge/GitHub-Pkkoi1-181717?style=for-the-badge&logo=github)](https://github.com/Pkkoi1)
+[![GitHub](https://img.shields.io/badge/GitHub-Pkkoi1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pkkoi1)
 ![Profile Views](https://komarev.com/ghpvc/?username=Pkkoi1&style=for-the-badge&color=0e75b6)
 
 </div>
 
 ---
 
-
-
 ## 👨‍💻 About Me | Giới thiệu
 
-<div align="center">
-<table border="0">
-<tr>
-<td width="65%" valign="center">
+<img align="right" width="380" src="https://github.com/user-attachments/assets/7884a2ec-5cb2-4ed0-ae38-91071b8c2357" alt="Developer Animation" />
 
 - 🎓 Software Engineering graduate.
 - 💻 Interested in Full-stack Web Development.
 - ⚛️ Experienced in ReactJS and TypeScript.
 - ⚙️ Familiar with Node.js and RESTful APIs.
 - 🗄️ Working with MongoDB and SQL databases.
-- 🤖 Interested in AI integration and modern technologies.
-- ⚡ Passionate about technology and coding.
+- 🤖 Interested in AI integration.
+- 🚀 Passionate about modern technologies.
+- ⚡ Always learning and improving.
 
-**Tiếng Việt**
+**🇻🇳 Tiếng Việt**
 
 Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Developer. Yêu thích xây dựng ứng dụng web hiện đại, tích hợp API và khám phá các công nghệ mới.
 
-</td>
-<td width="35%" align="center" valign="center">
+<br clear="all"/>
 
-<img src="https://github.com/user-attachments/assets/7884a2ec-5cb2-4ed0-ae38-91071b8c2357" width="" alt="Developer Animation"/>
+---
 
-</td>
-</tr>
-</table>
-</div>
------
 ## 🛠️ Tech Stack | Công nghệ
 
-### 🎨 Frontend
+### 🎨 Frontend Development
 
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
@@ -58,19 +50,19 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Dev
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind_CSS-06B6D4?style=for-the-badge&logo=tailwindcss&logoColor=white)
 ![Ant Design](https://img.shields.io/badge/Ant_Design-0170FE?style=for-the-badge&logo=antdesign&logoColor=white)
 
-### ⚙️ Backend
+### ⚙️ Backend Development
 
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=for-the-badge&logo=nodedotjs&logoColor=white)
 ![Java](https://img.shields.io/badge/Java-ED8B00?style=for-the-badge&logo=openjdk&logoColor=white)
 
-### 🗄️ Database & Search Engine
+### 🗄️ Databases & Search Engines
 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 ![SQL Server](https://img.shields.io/badge/SQL_Server-CC2927?style=for-the-badge&logo=microsoftsqlserver&logoColor=white)
 ![MariaDB](https://img.shields.io/badge/MariaDB-003545?style=for-the-badge&logo=mariadb&logoColor=white)
 ![Elasticsearch](https://img.shields.io/badge/Elasticsearch-005571?style=for-the-badge&logo=elasticsearch&logoColor=white)
 
-### 🔧 Tools & Others
+### 🔧 Development Tools & Platforms
 
 ![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
 ![GitHub](https://img.shields.io/badge/GitHub-181717?style=for-the-badge&logo=github&logoColor=white)
@@ -84,30 +76,22 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Dev
 
 ## 🌱 Currently Learning | Đang phát triển
 
-<table>
-<tr>
-<td width="65%" valign="center">
+<img align="right" width="340" src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" alt="Developer Animation" />
 
-- Advanced ReactJS and TypeScript.
-- Node.js and Back-End development.
-- RESTful API design and database management.
-- Full-stack application architecture.
-- AI integration in modern applications.
+- ⚛️ Advanced ReactJS and TypeScript.
+- ⚙️ Node.js and Backend Development.
+- 🔗 RESTful API Design.
+- 🗄️ Database Management.
+- 🏗️ Full-stack Application Architecture.
+- 🤖 AI Integration in Modern Applications.
 
-**Career Goal**
+### 🎯 Career Goal
 
 Continuously improving my technical skills, building practical applications, and growing as a Full-stack Developer.
 
-Không ngừng hoàn thiện kỹ năng chuyên môn, tích lũy kinh nghiệm thực tế và hướng đến khả năng xây dựng các ứng dụng hoàn chỉnh.
+Không ngừng hoàn thiện kỹ năng chuyên môn, tích lũy kinh nghiệm thực tế và phát triển khả năng xây dựng các ứng dụng hoàn chỉnh.
 
-</td>
-<td width="35%" align="center" valign="center">
-
-<img src="https://user-images.githubusercontent.com/74038190/221352989-518609ab-b4d1-459e-929f-a08cd2bd9b3c.gif" width="100%" alt="Developer animation"/>
-
-</td>
-</tr>
-</table>
+<br clear="all"/>
 
 ---
 
@@ -115,10 +99,16 @@ Không ngừng hoàn thiện kỹ năng chuyên môn, tích lũy kinh nghiệm t
 
 <div align="center">
 
-[![GitHub](https://img.shields.io/badge/GitHub-Pkkoi1-181717?style=for-the-badge&logo=github)](https://github.com/Pkkoi1)
+[![GitHub](https://img.shields.io/badge/GitHub-Pkkoi1-181717?style=for-the-badge&logo=github&logoColor=white)](https://github.com/Pkkoi1)
 
 **Open to learning opportunities, collaboration, and interesting projects!**
 
-*Thanks for visiting my profile! Have a great day! 🚀*
+💬 Feel free to connect with me.
+
+<br/>
+
+*Thanks for visiting my profile. Have a great day!* 🚀
+
+<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:0F172A,50:0284C7,100:38BDF8&height=120&section=footer"/>
 
 </div>
