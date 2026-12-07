@@ -20,7 +20,7 @@
 
 ## 👨‍💻 About Me | Giới thiệu
 
-<img align="right" width="42%" src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" alt="Developer Animation"/>
+<img align="right" width=30%" src="https://user-images.githubusercontent.com/74038190/212750996-938b257b-266c-45a7-9af7-655341c0f58b.gif" alt="Developer Animation"/>
 
 - 🎓 Software Engineering graduate.
 - 💻 Full-stack Web Development enthusiast.
