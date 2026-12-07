@@ -31,10 +31,6 @@
 - 🚀 Passionate about modern technologies.
 - ⚡ Always learning and improving.
 
-**🇻🇳 Tiếng Việt**
-
-Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng Full-stack Developer. Yêu thích xây dựng ứng dụng web hiện đại, tích hợp API và khám phá các công nghệ mới.
-
 <br clear="all"/>
 
 ---
