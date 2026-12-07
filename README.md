@@ -86,16 +86,6 @@ Tốt nghiệp ngành Kỹ thuật phần mềm, định hướng phát triển 
 
 ---
 
-## 📊 GitHub Statistics
-
-<div align="center">
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api?username=Pkkoi1&show_icons=true&theme=tokyonight&hide_border=true" />
-
-<img width="49%" src="https://github-readme-stats.vercel.app/api/top-langs/?username=Pkkoi1&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
 ## 🌱 Currently Learning | Đang học hỏi
 
 - Advanced ReactJS and TypeScript.
